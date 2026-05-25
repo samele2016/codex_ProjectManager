@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+project_manager.db
+.pm_versions/
+.venv/
+dist/
+build/
+*.spec
